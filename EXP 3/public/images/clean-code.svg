@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <rect width="300" height="400" rx="8" fill="#F5EEE5"/>
+  <rect x="0" y="0" width="16" height="400" fill="#D4C2AE"/>
+  <rect x="16" y="0" width="284" height="12" fill="#70452F"/>
+  <text x="36" y="54" font-family="sans-serif" font-size="10" font-weight="bold" fill="#B77B57" letter-spacing="1.5">SOFTWARE ENGINEERING</text>
+  <text x="36" y="102" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#38271D">Clean</text>
+  <text x="36" y="142" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#70452F">Code</text>
+  <text x="36" y="170" font-family="sans-serif" font-size="12" fill="#6E584B">Agile Software Craftsmanship</text>
+  <rect x="36" y="204" width="228" height="96" rx="10" fill="#70452F"/>
+  <text x="56" y="236" font-family="monospace" font-size="14" fill="#F5EEE5">&lt;cleanCode /&gt;</text>
+  <rect x="56" y="250" width="142" height="8" rx="4" fill="#B77B57"/>
+  <rect x="56" y="266" width="180" height="8" rx="4" fill="#F5EEE5" opacity="0.45"/>
+  <rect x="56" y="282" width="112" height="8" rx="4" fill="#F5EEE5" opacity="0.25"/>
+  <line x1="36" y1="328" x2="264" y2="328" stroke="#D4C2AE" stroke-width="1.5"/>
+  <text x="36" y="354" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#38271D">Robert C. Martin</text>
+  <text x="36" y="372" font-family="sans-serif" font-size="10" fill="#6E584B">COMPUTER SCIENCE</text>
+</svg>

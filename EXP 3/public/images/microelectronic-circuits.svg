@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <rect width="300" height="400" rx="8" fill="#5A3826"/>
+  <rect x="0" y="0" width="16" height="400" fill="#38271D"/>
+  <rect x="34" y="28" width="112" height="22" rx="11" fill="#B77B57" opacity="0.4"/>
+  <text x="90" y="43" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FFFCF8" text-anchor="middle" letter-spacing="1.2">ELECTRONICS</text>
+  <text x="34" y="92" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FFFCF8">Microelectronic</text>
+  <text x="34" y="122" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#F5EEE5">Circuits</text>
+  <g transform="translate(154, 228)" stroke="#F5EEE5" stroke-width="2" fill="none">
+    <rect x="-34" y="-34" width="68" height="68" rx="8" fill="#70452F" stroke="#B77B57"/>
+    <circle cx="0" cy="0" r="16" stroke="#FFFCF8"/>
+    <line x1="-58" y1="-16" x2="-34" y2="-16"/>
+    <line x1="-58" y1="16" x2="-34" y2="16"/>
+    <line x1="34" y1="-16" x2="58" y2="-16"/>
+    <line x1="34" y1="16" x2="58" y2="16"/>
+    <line x1="-16" y1="-58" x2="-16" y2="-34"/>
+    <line x1="16" y1="-58" x2="16" y2="-34"/>
+    <line x1="-16" y1="34" x2="-16" y2="58"/>
+    <line x1="16" y1="34" x2="16" y2="58"/>
+  </g>
+  <text x="34" y="346" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#FFFCF8">Sedra &amp; Smith</text>
+  <text x="34" y="364" font-family="sans-serif" font-size="10" fill="#E6DACB">ANALOG &amp; DIGITAL VLSI</text>
+</svg>
